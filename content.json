@@ -87,11 +87,13 @@
       "isActive": true
     },
     {
-      "id": "1",
-      "title": "請我喝杯咖啡",
-      "titleEn": "Buy Me a Coffee",
-      "url": "https://buymeacoffee.com/mujiz.today",
-      "icon": "Coffee",
+      "id": "referral-youtrip",
+      "title": "YouTrip 推廣連結",
+      "titleEn": "YouTrip Referral Link",
+      "url": "https://youtrip.onelink.me/ELLn/hwyyyep1",
+      "icon": "Link",
+      "imageUrl": "https://assets.mujiz.today/banner/referral/youtrip-card.webp",
+      "imageUrlEn": "https://assets.mujiz.today/banner/referral/youtrip-card-en.webp",
       "isActive": true
     },
     {
@@ -102,6 +104,14 @@
       "icon": "Link",
       "imageUrl": "https://assets.mujiz.today/banner/referral/tng-visa-travel-card.webp",
       "imageUrlEn": "https://assets.mujiz.today/banner/referral/tng-visa-travel-card-en.webp",
+      "isActive": true
+    },
+    {
+      "id": "1",
+      "title": "請我喝杯咖啡",
+      "titleEn": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/mujiz.today",
+      "icon": "Coffee",
       "isActive": true
     }
   ],
