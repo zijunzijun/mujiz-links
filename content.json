@@ -88,9 +88,9 @@
     },
     {
       "id": "referral-youtrip",
-      "title": "YouTrip 推廣連結",
-      "titleEn": "YouTrip Referral Link",
-      "url": "https://youtrip.onelink.me/ELLn/hwyyyep1",
+      "title": "YouTrip 推廣連結 (請確認App內有顯示推薦人資訊，\n若沒有顯示，請再次點擊推薦連結進入App，確認後再進行註冊.)",
+      "titleEn": "YouTrip Referral Link (Make sure the referrer's details are displayed before signing up. If not, try opening the app via the referral link again.)",
+      "url": "https://youtrip.onelink.me/ELLn/jgf83t6i",
       "icon": "Link",
       "imageUrl": "https://assets.mujiz.today/banner/referral/youtrip-card.webp",
       "imageUrlEn": "https://assets.mujiz.today/banner/referral/youtrip-card-en.webp",
